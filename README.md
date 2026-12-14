@@ -4,11 +4,11 @@
 
 <br/>
 <a href="https://discord.com/users/728590937441304586">
-    <img align ="left" alt='CodeCraftr's Discord" width="22px" src ="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />
+    <img align ="left" alt='CodeCraftr's Discord" width="22px" src ="https://skillicons.dev/icons?i=discord" />
                                                                                                                                   
   </a>
     <a href="https://github.com/CodeCraftr007">
-      <img align ="left" alt='CodeCraftr's Github" width="22px" src ="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" />
+      <img align ="left" alt='CodeCraftr's Github" width="22px" src ="https://skillicons.dev/icons?i=github" />
                                                                                                                                               </a>
                                                                                                                       </br>    
  </br><img src="https://statusbanner.com/banner/scenic-cover/728590937441304586.svg?hideTimestamp=1&animatedAvatar=1&showUsername=1&profileBackground=1" alt="Discord status">
